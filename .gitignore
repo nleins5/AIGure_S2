@@ -1,3 +1,10 @@
 __pycache__/
 dataset_cache/
 *.pyc
+*.DS_Store
+scratch_*
+debug_*
+failures_*
+fix_*
+print_*
+*.log
